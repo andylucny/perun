@@ -16,3 +16,5 @@ source "$HOME/venvs/perun/bin/activate"
 
 export HF_TOKEN=hf_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 python -u model_training.py
+
+# usage:  sbatch train.sh
